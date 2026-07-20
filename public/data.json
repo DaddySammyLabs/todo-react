@@ -1,0 +1,81 @@
+{
+  "categories": [
+    { "name": "Все" },
+    { "name": "Море" },
+    { "name": "Горы" },
+    { "name": "Архитектура" },
+    { "name": "Города" }
+  ],
+  "collections": [
+    {
+      "category": 2,
+      "name": "Поход в горы",
+      "photos": [
+        "/images/collection/mountains.avif",
+        "/images/collection/mountains1.avif",
+        "/images/collection/mountains2.avif",
+        "/images/collection/mountains3.avif"
+      ]
+    },
+    {
+      "category": 1,
+      "name": "Море (июнь)",
+      "photos": [
+        "/images/collection/ocean_sea.avif",
+        "/images/collection/ocean_sea1.avif",
+        "/images/collection/ocean_sea2.avif",
+        "/images/collection/ocean_sea3.avif"
+      ]
+    },
+    {
+      "category": 3,
+      "name": "Поездка в Европу",
+      "photos": [
+        "/images/collection/europe.avif",
+        "/images/collection/europe1.avif",
+        "/images/collection/europe2.avif",
+        "/images/collection/europe3.avif"
+      ]
+    },
+    {
+      "category": 3,
+      "name": "Идеальная архитектура",
+      "photos": [
+        "/images/collection/building.avif",
+        "/images/collection/building1.avif",
+        "/images/collection/building2.avif",
+        "/images/collection/building3.avif"
+      ]
+    },
+    {
+      "category": 3,
+      "name": "Красивые здания",
+      "photos": [
+        "/images/collection/building5.avif",
+        "/images/collection/building4.avif",
+        "/images/collection/building6.avif",
+        "/images/collection/building7.avif"
+      ]
+    },
+    {
+      "category": 4,
+      "name": "Путешествие по миру",
+      "photos": [
+        "/images/collection/world.avif",
+        "/images/collection/building7.avif",
+        "/images/collection/world1.avif",
+        "/images/collection/world2.avif"
+      ]
+    },
+    {
+      "category": 2,
+      "name": "Путешествие куда-то",
+      "photos": [
+        "/images/collection/travel.avif",
+        "/images/collection/travel1.avif",
+        "/images/collection/travel2.avif",
+        "/images/collection/travel3.avif"
+      ]
+    }
+  ]
+}

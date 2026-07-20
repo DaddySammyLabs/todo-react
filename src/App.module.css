@@ -1,0 +1,32 @@
+@import "./providers/theme/theme-colors.css";
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.app {
+  margin: 100px auto;
+  text-align: center;
+}
+
+.app button {
+  padding: 15px 40px;
+  background-color: transparent;
+  border: 1px solid var(--main-text-color);
+  transition: all 500ms ease;
+
+  border-radius: 8px;
+  color: var(--main-text-color);
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+}
+
+.app button:hover {
+  background-color: #4824ff76;
+  transform: scale(1.03);
+}
+.app button:active {
+  transform: scale(1);
+}
