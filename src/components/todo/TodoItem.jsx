@@ -11,9 +11,7 @@ const TodoItem = ({ todo, handleToggleTodo, handleRemoveTask }) => {
         onChange={() => handleToggleTodo(todo.id)}
       />
 
-      <h3>
-        {todo.id}. {todo.task}
-      </h3>
+      <h3>{todo.task}</h3>
       <button onClick={() => handleRemoveTask(todo.id)} aria-label="remove" />
     </div>
   );
