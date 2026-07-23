@@ -1,16 +1,14 @@
-import { useState } from "react";
 import "./assets/styles/index.css";
 import styles from "./App.module.css";
+import useAppState from "./useAppState";
 
 import texts from "./constants/texts";
-import useLanguage from "./providers/languages/useLanguage";
 
 import Header from "./components/header/Header";
+import Todo from "./components/todo/Todo";
 
 function App() {
-  const [count, setCount] = useState(0);
-
-  const { language, setLanguage } = useLanguage();
+  const { count, setCount, language, setLanguage } = useAppState();
 
   return (
     <>
@@ -21,13 +19,7 @@ function App() {
       />
       <div className={styles.container}>
         <div className={styles.app}>
-          <button
-            type="button"
-            className="counter"
-            onClick={() => setCount((count) => count + 1)}
-          >
-            Count is {count}
-          </button>
+          <Todo />
         </div>
       </div>
     </>

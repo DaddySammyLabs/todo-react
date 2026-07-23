@@ -1,0 +1,116 @@
+/* @import "./providers/theme/theme-colors.css"; */
+
+.todo {
+  padding: 15px 20px 40px 20px;
+
+  border-radius: 10px;
+  border: 1px solid var(--block--border-color);
+  box-shadow: 0px 5px 10px var(--block--border-color);
+}
+
+.todo h1 {
+  margin-bottom: 20px;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+/* TodoItems */
+.items {
+  display: flex;
+  gap: 20px;
+}
+
+.items h3 {
+  font-weight: 400;
+  font-size: 20px;
+  width: 100%;
+  margin-bottom: 6px;
+}
+
+.check {
+  width: 20px;
+}
+
+/* input */
+.addTaskfields {
+  font-family: "Montserrat", sans-serif;
+  outline: none;
+  border: 1px solid var(--input-border);
+  margin-top: 20px;
+
+  border-radius: 5px;
+  border-bottom: 2px solid var(--input--border-bottom);
+
+  padding: 10px 20px;
+  width: 100%;
+  font-size: 16px;
+}
+
+.addTaskfields:focus {
+  border-bottom: 2px solid #ffdd00;
+}
+
+.items button {
+  height: 20px;
+  width: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0;
+  outline: none;
+  transition: all 500ms ease;
+}
+
+.items button::before,
+.items button::after {
+  content: "";
+  position: absolute;
+
+  width: 13px;
+  height: 1px;
+  background-color: var(--main-text-color);
+}
+
+.items button::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.items button::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.items button:hover {
+  transform: scale(1.12);
+}
+
+@media (min-width: 320px) {
+}
+@media (min-width: 375px) {
+}
+@media (min-width: 412px) {
+}
+@media (min-width: 500px) {
+}
+@media (min-width: 768px) {
+  .todo {
+    padding: 20px 30px 40px 30px;
+    border-radius: 15px;
+    width: 70%;
+    margin: 0 auto;
+  }
+
+  .addTaskfields {
+    padding: 10px 20px;
+    width: 90%;
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 900px) {
+}
+
+@media (min-width: 1024px) {
+}
+
+@media (min-width: 1440px) {
+}

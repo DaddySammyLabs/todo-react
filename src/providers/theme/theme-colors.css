@@ -1,58 +1,41 @@
 html[data-theme="light"] {
-  --main-background: #fff;
-  --header-background: #ffffffe1;
-  --service-background: #fbfaff;
-  /* --service-background: #f9f7fe; */
-  --loading--text-color: hsl(249, 84%, 77%);
-  --pagination--hover-color: #dfdafc;
+  --block--border-color: #ccc;
 
-  --hero-background: #4050de;
+  --input-border: #e3e3e3;
+  --input--border-bottom: #a7a6a6;
+  --add--button-background: #180589;
+  --add--button-border: blue;
 
   --main-text-color: navy;
   --text-color: #17132b;
   --title-color: #4824ff;
-  /* --hero-text-color: #000; */
 
   --switch-background: #eeebff;
-  --theme-background: #fff;
 
-  --title-border-color: #4824ff30;
-
-  --main-elements-color: #eeebff;
-  --elements-color: #cdc4fd;
-  --elements-text-color: #fff;
-
-  --tag-text-color: #4824ff;
+  --main-background: #fff;
+  --header-background: #ffffffe1;
+  --service-background: #fbfaff;
+  --hero-background: #4050de;
   --selected-tag-background: #180196a6;
 }
 
 html[data-theme="dark"] {
-  --main-background: #04001a;
-  --header-background: #04001af1;
-  --service-background: #060026;
+  --block--border-color: #1f1f4c;
 
-  --loading--text-color: #836afe6a;
-  --pagination--hover-color: #000;
-
-  --hero-background: transparent;
+  --input-border: transparent;
+  --input--border-bottom: #170186;
+  --add--button-background: #130a45;
+  --add--button-border: #ffdd00;
 
   --main-text-color: #fff;
   --text-color: #fefefe;
   --title-color: #6f52fd;
 
-  /* --switch-background: #333; */
-  /* --switch-background: #120940; */
   --switch-background: #2b2058;
-  --theme-background: #4824ff;
 
-  --title-border-color: #7073a779;
-
-  --main-elements-color: #4824ff;
-  --main-elements-color: #180196a6;
-  --elements-color: #4824ff6a;
-  --elements-text-color: #000;
-
-  --tag-text-color: #fff;
-  /* --selected-tag-background: #04001a; */
+  --main-background: #04001a;
+  --header-background: #04001af1;
+  --service-background: #060026;
+  --hero-background: transparent;
   --selected-tag-background: #120749;
 }

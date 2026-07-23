@@ -1,6 +1,6 @@
 const texts = {
   en: {
-    title: "Todo app",
+    title: "ToDo app",
     collection: "My photo collection",
     search: "Name search",
     loading: "The Download Is underway ...",
